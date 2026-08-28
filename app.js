@@ -10,13 +10,6 @@ app.set("view engine", "ejs");
 app.use(express.static("public"));
 
 // PostgreSQL Connection
-const pool = new Pool({
-    user: "postgres",
-    host: "localhost",
-    database: "hosteldb",
-    password: "Shrawani@123",   // 👉 change this
-    port: 5432,
-});
 
 // Test DB Connection
 pool.connect((err) => {
